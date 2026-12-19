@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/user-backend
-  tag: development-9610d81
+  tag: development-e0532fd
 jwt:
   secret: your-jwt-secret-change-in-production
 networkPolicy:
